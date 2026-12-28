@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#fff7f4" />
+  <title>رسالة صغيرة من قلبي</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&family=Reem+Kufi+Ink&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#542b3a;--rose:#d95f7c;--rose-dark:#b74463;--cream:#fff8f5;--pink:#ffe8ec;--gold:#e6b96b}
+    *{box-sizing:border-box} body{margin:0;min-height:100vh;color:var(--ink);font-family:Alexandria,"Segoe UI",sans-serif;background:radial-gradient(ellipse at 12% 12%,#ffe9eb 0,transparent 30%),radial-gradient(ellipse at 88% 85%,#f9e6d9 0,transparent 32%),var(--cream);overflow-x:hidden}
+    .float{position:fixed;z-index:0;opacity:.35;color:#e8899d;pointer-events:none;animation:drift 7s ease-in-out infinite}.f1{top:9%;left:8%;font-size:34px}.f2{top:62%;left:4%;font-size:22px;animation-delay:-3s}.f3{top:18%;right:5%;font-size:26px;animation-delay:-1s}.f4{bottom:8%;right:8%;font-size:36px;animation-delay:-4s}@keyframes drift{50%{transform:translateY(-13px) rotate(8deg)}}
+    main{position:relative;z-index:1;width:min(740px,calc(100% - 30px));margin:42px auto 52px}.card{background:rgba(255,255,255,.88);border:1px solid rgba(217,95,124,.17);border-radius:30px;box-shadow:0 22px 70px #9a52651a;padding:clamp(24px,6vw,54px);overflow:hidden;position:relative}.card:before{content:"";position:absolute;width:170px;height:170px;border:1px solid #f4d5d9;border-radius:50%;top:-105px;left:-50px;box-shadow:0 0 0 18px #fff7f4,0 0 0 19px #f7e4e6}
+    .eyebrow{text-align:center;color:var(--rose-dark);font-size:12px;letter-spacing:1px;font-weight:600}.heartmark{display:flex;justify-content:center;margin:14px auto 8px;color:var(--rose);font-size:34px;filter:drop-shadow(0 5px 8px #d95f7c30)}h1{font-family:"Reem Kufi Ink",Alexandria,sans-serif;text-align:center;font-weight:400;font-size:clamp(28px,6vw,43px);margin:0 0 12px;color:#6b3449}.intro{text-align:center;line-height:2;color:#896b76;font-size:14px;margin:0 auto 30px;max-width:480px}
+    .formbox{background:#fff8f7;border:1px solid #f3dce0;border-radius:22px;padding:22px;margin:0 auto 18px}.label{display:block;font-size:13px;font-weight:700;margin-bottom:12px}.roles{display:flex;gap:8px;flex-wrap:wrap}.role{appearance:none;border:1px solid #f0d5db;background:white;color:#795363;border-radius:999px;padding:9px 13px;font:500 12px Alexandria,sans-serif;cursor:pointer;transition:.2s}.role:hover,.role.active{background:var(--rose);border-color:var(--rose);color:white;transform:translateY(-1px);box-shadow:0 5px 12px #d95f7c30}
+    .fieldrow{position:relative;display:flex;gap:10px;align-items:center}.fieldrow input{width:100%;height:49px;border:1px solid #ebd4da;border-radius:14px;padding:0 15px;background:white;color:var(--ink);font:500 14px Alexandria,sans-serif;outline:none;transition:.2s}.fieldrow input:focus{border-color:var(--rose);box-shadow:0 0 0 4px #d95f7c17}.fieldrow input::placeholder{color:#b99ca6}.hint{font-size:11px;line-height:1.8;color:#987d87;margin:9px 2px 0}.error{display:none;color:#b74463;font-size:12px;margin:10px 2px 0}.go{width:100%;margin-top:18px;border:0;border-radius:15px;background:linear-gradient(135deg,#e87991,#ce5272);color:white;padding:15px 18px;font:600 14px Alexandria,sans-serif;cursor:pointer;box-shadow:0 8px 18px #d95f7c38;transition:.2s}.go:hover{transform:translateY(-2px);box-shadow:0 12px 23px #d95f7c42}.letter{display:none;margin-top:26px;animation:appear .6s ease both}@keyframes appear{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}.letter.open{display:block}.divider{display:flex;align-items:center;gap:12px;color:#dc91a1;justify-content:center;margin:6px 0 20px}.divider:before,.divider:after{content:"";height:1px;background:#f0d9dd;flex:1}.letter h2{text-align:center;font-family:"Reem Kufi Ink",Alexandria,sans-serif;font-weight:400;color:#a84060;font-size:24px;margin:0 0 19px}.letter p{font-size:14px;line-height:2.15;margin:0 0 15px;color:#654754}.letter strong{color:#ac3e5e;font-weight:700}.signature{text-align:center;color:#aa6578;font-size:13px;padding-top:8px}.signature span{font-size:18px;color:var(--rose)}footer{text-align:center;color:#b28e98;font-size:11px;margin-top:20px}
+    .next{display:block;width:min(230px,100%);margin:22px auto 4px;border:1px solid #e8b8c3;border-radius:14px;background:white;color:#a84060;padding:13px 18px;font:600 13px Alexandria,sans-serif;cursor:pointer;transition:.2s}.next:hover{background:#fff1f3;transform:translateY(-1px)}.second{display:none;margin-top:25px;padding-top:4px}.second.open{display:block;animation:appear .6s ease both}.photo-heart{display:flex;justify-content:center;margin:25px auto 4px}.photo-heart svg{display:block;width:min(300px,75vw);height:auto;overflow:visible;filter:drop-shadow(0 12px 18px #a8406033)}.photo-caption{text-align:center;color:#aa6578;font-size:12px;margin:12px 0 0}
+    @media(max-width:520px){main{margin:18px auto 30px}.card{border-radius:24px}.formbox{padding:17px}.role{padding:8px 10px;font-size:11px}.letter p{font-size:13px}}
+  </style>
+</head>
+<body>
+  <span class="float f1">♡</span><span class="float f2">✿</span><span class="float f3">♡</span><span class="float f4">✧</span>
+  <main>
+    <section class="card">
+      <div class="eyebrow">كلمتين من القلب، مخصوص ليكي</div>
+      <div class="heartmark">♡</div>
+      <h1>رسالة اعتذار صغيرة</h1>
+      <p class="intro">قبل ما تقري، اختاريلي الاسم اللي بتحبي أندهلك بيه…<br>عشان الرسالة دي ليكي إنتِ وبس 💌</p>
+      <div class="formbox">
+        <label class="label" for="nickname">اسمك عندي إيه؟</label>
+        <div class="roles" id="roles" aria-label="اختاري وصفك">
+          <button class="role" type="button">مراتي</button><button class="role" type="button">حبيبتي</button><button class="role" type="button">عشيقتي</button><button class="role" type="button">روحي</button><button class="role" type="button">قلبي وروح قلبي</button><button class="role" type="button">قمري</button><button class="role" type="button">وردتي</button><button class="role" type="button">أغلى ما عندي</button>
+        </div>
+        <label class="label" for="nickname" style="margin-top:20px">واسم الدلع؟</label>
+        <div class="fieldrow"><input id="nickname" list="nicknames" autocomplete="off" placeholder="حبيبه، بسبوسه…" aria-describedby="hint error"><datalist id="nicknames"><option value="حبيبه"><option value="حبيبة"><option value="بسبوسه"><option value="بسبوستي"><option value="بسبوستى"></datalist></div>
+        <div class="hint" id="hint">اختاري أو اكتبي: حبيبه، حبيبة، بسبوسه، بسبوستي، أو بسبوستى.</div>
+        <div class="error" id="error" role="alert">اختاري اسم دلع من الأسماء اللي فوق يا روحي 🤍</div>
+        <button class="go" id="reveal" type="button">صح… هي حبيبة قلبي 💗</button>
+      </div>
+      <article class="letter" id="letter" aria-live="polite">
+        <div class="divider">♡</div>
+        <h2 id="hello">حبيبه…</h2>
+        <p id="p1"></p>
+        <p id="p2"></p>
+        <p id="p3"></p>
+        <div class="signature">بحبك قد الدنيا <span>♥</span></div>
+        <button class="next" id="next" type="button">التالي للرسالة التانية ↓</button>
+        <section class="second" id="second" aria-live="polite">
+          <div class="divider">♡</div>
+          <h2>وكمان حاجة عايز أقولها…</h2>
+          <p id="p4"></p>
+          <figure class="photo-heart">
+            <svg viewBox="0 0 320 300" role="img" aria-labelledby="photoTitle">
+              <title id="photoTitle">صورتك جوه قلب كبير</title>
+              <defs><clipPath id="heartClip"><path d="M160 282C137 261 22 177 22 102 22 48 57 17 105 17c27 0 45 14 55 38 10-24 28-38 55-38 48 0 83 31 83 85 0 75-115 159-138 180Z"/></clipPath></defs>
+              <image href="assets/h2.png" x="54" y="10" width="212" height="286" preserveAspectRatio="xMidYMid slice" clip-path="url(#heartClip)"/>
+              <path d="M160 282C137 261 22 177 22 102 22 48 57 17 105 17c27 0 45 14 55 38 10-24 28-38 55-38 48 0 83 31 83 85 0 75-115 159-138 180Z" fill="none" stroke="#d95f7c" stroke-width="5"/>
+            </svg>
+          </figure>
+          <div class="photo-caption">إنتِ جوه قلبي دايمًا ♡</div>
+          <div class="signature">بحبك يا روحي <span>♥</span></div>
+        </section>
+      </article>
+    </section>
+    <footer>اتكتبت بكل الحب… وبكل الندم على زعلك 🤍</footer>
+  </main>
+  <script>
+    const allowed = ['حبيبه','حبيبة','بسبوسه','بسبوستي','بسبوستى'];
+    const input = document.querySelector('#nickname');
+    const error = document.querySelector('#error');
+    document.querySelectorAll('.role').forEach(button => button.addEventListener('click', () => {
+      document.querySelectorAll('.role').forEach(item => item.classList.remove('active'));
+      button.classList.add('active');
+    }));
+    document.querySelector('#reveal').addEventListener('click', () => {
+      const name = input.value.trim();
+      if (!allowed.includes(name)) { error.style.display = 'block'; input.focus(); return; }
+      error.style.display = 'none';
+      document.querySelector('#hello').textContent = `${name}…`;
+      document.querySelector('#p1').innerHTML = `${name}، أنا بحبك يا ${name} وبحب غيرتك، وبحب زعلك، وبحب إحراجك وكسوفك. بحبك أكتر من نفسي وبعشقك، ومفيش غيرك هياخد مكانك… <strong>إنتِ وبس</strong>.`;
+      document.querySelector('#p2').textContent = `متزعليش مني يا روحي، أنا آسف لو زعلتك أو بزعلك، وآسف لو ضايقتك أو بضايقك. آسف على الزعل اللي عملتهولك من أول ما كلمتك. إنتِ حبيبتي ومقدرش على زعلك؛ كله يهون عندي إلا دمعتك أو زعلك. بعشقك يا روحي.`;
+      document.querySelector('#p3').innerHTML = `أنا عمري ما هعمل كل ده إلا ليكي يا روحي، ليكي وبس. <strong>بتاعتي ليكي وبس</strong>… أنا مقدرش أبعد عنك، ولا إنتِ تبعدي عني. إنتِ أغلى حاجة في قلبي، ووعد مني أحاول دايمًا أكون أحنّ عليكي وأصالحك لما أزعلك.`;
+      document.querySelector('#p4').textContent = `أنا عاوزك تفتحي الواتس وتردي وتاخدي حريتك، ده حقك وأنا راضي. إنتِ حبيبتي وهتبقي مراتي غصب عن أي حد إن شاء الله. أنا أصلًا مدخلك الواتس عشان تردي وتشوفي وتاخدي راحتك، ده بتاعك يا روحي. إنتِ حرة تعملي فيه أي حاجة. أووعي وإياكي تقولي: «اتعديت حدودي» أو «ده مينفعش»؛ لأ، إنتِ حبيبتي وأنا موووووافق جدًا ومبسوط وفرحان. بحبك.`;
+      document.querySelector('#letter').classList.add('open');
+      document.querySelector('#letter').scrollIntoView({behavior:'smooth',block:'nearest'});
+    });
+    document.querySelector('#next').addEventListener('click', () => {
+      document.querySelector('#second').classList.add('open');
+      document.querySelector('#second').scrollIntoView({behavior:'smooth',block:'nearest'});
+    });
+  </script>
+</body>
+</html>
