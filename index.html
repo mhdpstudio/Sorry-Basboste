@@ -27,17 +27,15 @@
       <div class="eyebrow">كلمتين من القلب، مخصوص ليكي</div>
       <div class="heartmark">♡</div>
       <h1>رسالة اعتذار صغيرة</h1>
-      <p class="intro">قبل ما تقري، اختاريلي الاسم اللي بتحبي أندهلك بيه…<br>عشان الرسالة دي ليكي إنتِ وبس 💌</p>
+      <p class="intro">اسم مراتي وحبيبتي وعشيقتي وروحي وقلبي وروح قلبي وقمري ووردتي وأغلى ما عندي إيه؟ 💌</p>
       <div class="formbox">
-        <label class="label" for="nickname">أناديكي بإيه يا…</label>
         <div class="roles" id="roles" aria-label="اختاري وصفك">
           <button class="role" type="button">يا مراتي</button><button class="role" type="button">يا حبيبتي</button><button class="role" type="button">يا عشيقتي</button><button class="role" type="button">يا روحي</button><button class="role" type="button">يا قلبي وروح قلبي</button><button class="role" type="button">يا قمري</button><button class="role" type="button">يا وردتي</button><button class="role" type="button">يا أغلى ما عندي</button>
         </div>
-        <label class="label" for="nickname" style="margin-top:20px">واسم الدلع؟</label>
-        <div class="fieldrow"><input id="nickname" list="nicknames" autocomplete="off" placeholder="حبيبه، بسبوسه…" aria-describedby="hint error"><datalist id="nicknames"><option value="حبيبه"><option value="حبيبة"><option value="بسبوسه"><option value="بسبوستي"><option value="بسبوستى"></datalist></div>
-        <div class="hint" id="hint">اختاري أو اكتبي: حبيبه، حبيبة، بسبوسه، بسبوستي، أو بسبوستى.</div>
-        <div class="error" id="error" role="alert">اختاري اسم دلع من الأسماء اللي فوق يا روحي 🤍</div>
-        <button class="go" id="reveal" type="button">صح… هي حبيبة قلبي 💗</button>
+        <label class="label" for="nickname" style="margin-top:20px">اسم الدلع</label>
+        <div class="fieldrow"><input id="nickname" list="nicknames" autocomplete="off" aria-describedby="error"><datalist id="nicknames"><option value="حبيبه"><option value="حبيبة"><option value="بسبوسه"><option value="بسبوستي"><option value="بسبوستى"></datalist></div>
+        <div class="error" id="error" role="alert">الاسم ده مش من أسماء الدلع المعتمدة 🤍</div>
+        <button class="go" id="reveal" type="button">تأكيد</button>
       </div>
       <article class="letter" id="letter" aria-live="polite">
         <div class="divider">♡</div>
@@ -78,6 +76,7 @@
       const name = input.value.trim();
       if (!allowed.includes(name)) { error.style.display = 'block'; input.focus(); return; }
       error.style.display = 'none';
+      document.querySelector('#reveal').textContent = 'صح هي حبيبة قلبي 💗';
       document.querySelector('#hello').textContent = `${name}…`;
       document.querySelector('#p1').innerHTML = `${name}، أنا بحبك يا ${name} وبحب غيرتك، وبحب زعلك، وبحب إحراجك وكسوفك. بحبك أكتر من نفسي وبعشقك، ومفيش غيرك هياخد مكانك… <strong>إنتِ وبس</strong>.`;
       document.querySelector('#p2').textContent = `متزعليش مني يا روحي، أنا آسف لو زعلتك أو بزعلك، وآسف لو ضايقتك أو بضايقك. آسف على الزعل اللي عملتهولك من أول ما كلمتك. إنتِ حبيبتي ومقدرش على زعلك؛ كله يهون عندي إلا دمعتك أو زعلك. بعشقك يا روحي.`;
